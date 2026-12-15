@@ -1,0 +1,501 @@
+SaleID,SaleDate,Region,City,Category,Product,Quantity,UnitPrice_INR,DiscountPct,TotalSales_INR,PaymentMethod
+S0001,2025-05-06,North,Delhi,Electronics,Headphones,6,1499,5,8544.30,Card
+S0002,2025-08-05,North,Delhi,Beauty,Shampoo,1,249,15,211.65,UPI
+S0003,2025-11-05,North,Delhi,Grocery,Cooking Oil 1L,2,165,15,280.50,Card
+S0004,2025-05-23,West,Mumbai,Grocery,Cooking Oil 1L,4,165,15,561.00,Card
+S0005,2025-04-21,West,Pune,Clothing,Jeans,3,1299,0,3897.00,UPI
+S0006,2025-06-26,North,Jaipur,Home,Water Bottle,1,349,5,331.55,UPI
+S0007,2025-02-10,West,Pune,Beauty,Shampoo,1,249,10,224.10,Cash
+S0008,2025-05-29,South,Hyderabad,Electronics,Mouse,1,699,0,699.00,Card
+S0009,2025-11-22,North,Jaipur,Home,Water Bottle,3,349,10,942.30,Card
+S0010,2025-12-26,East,Kolkata,Clothing,Jeans,2,1299,5,2468.10,Card
+S0011,2025-05-19,South,Chennai,Grocery,Rice 5kg,4,420,10,1512.00,Card
+S0012,2025-06-11,East,Bhubaneswar,Electronics,Headphones,2,1499,0,2998.00,Cash
+S0013,2025-04-19,North,Jaipur,Grocery,Cooking Oil 1L,5,165,5,783.75,Net Banking
+S0014,2025-05-07,West,Pune,Grocery,Rice 5kg,3,420,0,1260.00,Net Banking
+S0015,2025-09-18,West,Pune,Clothing,Jeans,2,1299,0,2598.00,UPI
+S0016,2025-12-15,North,Jaipur,Electronics,Mouse,2,699,0,1398.00,UPI
+S0017,2025-09-28,West,Pune,Home,Water Bottle,5,349,10,1570.50,UPI
+S0018,2025-02-27,North,Jaipur,Beauty,Shampoo,3,249,5,709.65,Net Banking
+S0019,2025-09-14,South,Hyderabad,Home,Desk Lamp,1,899,5,854.05,UPI
+S0020,2025-03-20,East,Bhubaneswar,Beauty,Shampoo,5,249,0,1245.00,Card
+S0021,2025-01-10,North,Delhi,Beauty,Face Wash,3,299,10,807.30,Cash
+S0022,2025-10-18,East,Kolkata,Grocery,Cooking Oil 1L,1,165,0,165.00,UPI
+S0023,2025-03-07,West,Pune,Electronics,Mouse,5,699,0,3495.00,Card
+S0024,2025-04-19,East,Kolkata,Beauty,Shampoo,5,249,10,1120.50,Cash
+S0025,2025-08-20,West,Mumbai,Clothing,Jeans,4,1299,15,4416.60,Card
+S0026,2025-10-29,South,Chennai,Electronics,Mouse,3,699,0,2097.00,Card
+S0027,2025-04-28,South,Hyderabad,Electronics,Headphones,1,1499,0,1499.00,UPI
+S0028,2025-05-23,East,Bhubaneswar,Electronics,Mouse,5,699,0,3495.00,Card
+S0029,2025-05-05,South,Bengaluru,Beauty,Face Wash,5,299,10,1345.50,Net Banking
+S0030,2025-07-01,South,Bengaluru,Electronics,Mouse,1,699,10,629.10,Net Banking
+S0031,2025-02-01,West,Pune,Electronics,Headphones,6,1499,0,8994.00,Cash
+S0032,2025-10-02,North,Jaipur,Grocery,Cooking Oil 1L,2,165,0,330.00,Card
+S0033,2025-05-08,West,Mumbai,Grocery,Rice 5kg,3,420,10,1134.00,Net Banking
+S0034,2025-01-08,North,Delhi,Electronics,Headphones,6,1499,15,7644.90,Card
+S0035,2025-04-20,South,Bengaluru,Home,Water Bottle,4,349,10,1256.40,UPI
+S0036,2025-05-16,South,Bengaluru,Home,Water Bottle,1,349,10,314.10,Cash
+S0037,2025-03-21,West,Mumbai,Beauty,Shampoo,6,249,10,1344.60,Cash
+S0038,2025-02-01,South,Chennai,Electronics,Headphones,5,1499,15,6370.75,Cash
+S0039,2025-09-15,North,Delhi,Electronics,Headphones,5,1499,10,6745.50,UPI
+S0040,2025-02-04,North,Delhi,Grocery,Rice 5kg,1,420,15,357.00,Net Banking
+S0041,2025-11-01,North,Delhi,Beauty,Face Wash,2,299,15,508.30,UPI
+S0042,2025-06-11,West,Pune,Beauty,Face Wash,5,299,15,1270.75,Card
+S0043,2025-03-09,East,Bhubaneswar,Grocery,Cooking Oil 1L,3,165,10,445.50,Net Banking
+S0044,2025-11-15,East,Kolkata,Electronics,Mouse,1,699,10,629.10,UPI
+S0045,2025-06-28,South,Hyderabad,Beauty,Shampoo,3,249,0,747.00,Card
+S0046,2025-10-06,East,Bhubaneswar,Clothing,T-Shirt,2,599,10,1078.20,UPI
+S0047,2025-03-01,East,Kolkata,Electronics,Mouse,2,699,5,1328.10,Card
+S0048,2025-06-25,East,Kolkata,Clothing,T-Shirt,5,599,0,2995.00,Cash
+S0049,2025-11-21,West,Pune,Clothing,T-Shirt,1,599,0,599.00,Cash
+S0050,2025-11-23,North,Jaipur,Electronics,Headphones,3,1499,0,4497.00,Card
+S0051,2025-10-15,West,Mumbai,Beauty,Shampoo,6,249,10,1344.60,UPI
+S0052,2025-07-09,North,Delhi,Grocery,Rice 5kg,5,420,0,2100.00,Net Banking
+S0053,2025-01-21,South,Bengaluru,Electronics,Headphones,3,1499,5,4272.15,Card
+S0054,2025-07-28,South,Chennai,Electronics,Mouse,3,699,15,1782.45,Card
+S0055,2025-01-13,South,Hyderabad,Grocery,Rice 5kg,2,420,10,756.00,Cash
+S0056,2025-12-26,West,Mumbai,Grocery,Cooking Oil 1L,3,165,0,495.00,Net Banking
+S0057,2025-08-24,North,Jaipur,Home,Desk Lamp,2,899,0,1798.00,Cash
+S0058,2025-07-24,South,Bengaluru,Grocery,Cooking Oil 1L,1,165,0,165.00,Cash
+S0059,2025-07-24,North,Jaipur,Clothing,T-Shirt,3,599,15,1527.45,UPI
+S0060,2025-05-16,North,Delhi,Clothing,T-Shirt,2,599,15,1018.30,UPI
+S0061,2025-08-12,West,Mumbai,Clothing,Jeans,6,1299,5,7404.30,Net Banking
+S0062,2025-01-01,South,Chennai,Clothing,T-Shirt,1,599,10,539.10,Card
+S0063,2025-11-16,East,Bhubaneswar,Home,Water Bottle,1,349,5,331.55,UPI
+S0064,2025-06-17,East,Bhubaneswar,Beauty,Shampoo,3,249,10,672.30,Cash
+S0065,2025-12-13,South,Chennai,Grocery,Cooking Oil 1L,4,165,10,594.00,Card
+S0066,2025-06-05,East,Bhubaneswar,Home,Water Bottle,5,349,0,1745.00,Card
+S0067,2025-08-27,West,Pune,Beauty,Face Wash,5,299,5,1420.25,Net Banking
+S0068,2025-12-04,South,Hyderabad,Beauty,Shampoo,4,249,0,996.00,Cash
+S0069,2025-04-26,East,Kolkata,Electronics,Mouse,2,699,5,1328.10,Card
+S0070,2025-11-09,North,Delhi,Electronics,Headphones,2,1499,10,2698.20,Net Banking
+S0071,2025-09-11,West,Pune,Beauty,Face Wash,2,299,10,538.20,Card
+S0072,2025-04-23,South,Hyderabad,Electronics,Headphones,1,1499,10,1349.10,Net Banking
+S0073,2025-08-22,North,Delhi,Beauty,Shampoo,2,249,0,498.00,Net Banking
+S0074,2025-08-07,East,Bhubaneswar,Home,Desk Lamp,5,899,15,3820.75,Card
+S0075,2025-11-23,West,Pune,Home,Desk Lamp,3,899,0,2697.00,Net Banking
+S0076,2025-05-27,South,Hyderabad,Clothing,T-Shirt,4,599,0,2396.00,Cash
+S0077,2025-03-12,East,Kolkata,Clothing,Jeans,5,1299,0,6495.00,Card
+S0078,2025-02-02,West,Pune,Grocery,Rice 5kg,6,420,0,2520.00,Net Banking
+S0079,2025-02-01,East,Kolkata,Beauty,Shampoo,4,249,10,896.40,Net Banking
+S0080,2025-10-22,West,Pune,Beauty,Face Wash,6,299,0,1794.00,Net Banking
+S0081,2025-08-03,North,Delhi,Clothing,Jeans,3,1299,10,3507.30,Net Banking
+S0082,2025-01-15,South,Bengaluru,Clothing,T-Shirt,4,599,10,2156.40,Cash
+S0083,2025-11-15,West,Mumbai,Grocery,Rice 5kg,4,420,0,1680.00,Net Banking
+S0084,2025-03-11,North,Jaipur,Electronics,Mouse,6,699,10,3774.60,Card
+S0085,2025-04-19,North,Jaipur,Clothing,T-Shirt,4,599,5,2276.20,Cash
+S0086,2025-05-10,East,Kolkata,Home,Water Bottle,3,349,10,942.30,Net Banking
+S0087,2025-04-25,North,Delhi,Beauty,Shampoo,1,249,5,236.55,UPI
+S0088,2025-11-15,North,Delhi,Grocery,Cooking Oil 1L,2,165,0,330.00,Card
+S0089,2025-10-16,South,Hyderabad,Home,Desk Lamp,6,899,0,5394.00,Net Banking
+S0090,2025-11-07,East,Kolkata,Clothing,Jeans,2,1299,15,2208.30,Card
+S0091,2025-06-09,East,Bhubaneswar,Electronics,Mouse,5,699,0,3495.00,Net Banking
+S0092,2025-02-22,South,Chennai,Electronics,Mouse,5,699,0,3495.00,Cash
+S0093,2025-09-30,North,Jaipur,Beauty,Face Wash,1,299,5,284.05,Cash
+S0094,2025-01-07,North,Jaipur,Beauty,Shampoo,6,249,5,1419.30,Net Banking
+S0095,2025-12-29,North,Delhi,Home,Water Bottle,3,349,10,942.30,Net Banking
+S0096,2025-11-12,South,Chennai,Beauty,Shampoo,6,249,5,1419.30,Net Banking
+S0097,2025-05-18,West,Pune,Home,Water Bottle,6,349,15,1779.90,Card
+S0098,2025-08-26,North,Jaipur,Clothing,T-Shirt,4,599,0,2396.00,Cash
+S0099,2025-09-07,North,Delhi,Home,Desk Lamp,3,899,0,2697.00,Cash
+S0100,2025-12-26,East,Bhubaneswar,Clothing,Jeans,3,1299,15,3312.45,UPI
+S0101,2025-09-08,South,Chennai,Electronics,Mouse,2,699,10,1258.20,Card
+S0102,2025-02-17,West,Pune,Home,Desk Lamp,4,899,0,3596.00,Card
+S0103,2025-07-08,West,Pune,Grocery,Cooking Oil 1L,3,165,15,420.75,Cash
+S0104,2025-12-26,West,Pune,Beauty,Shampoo,3,249,5,709.65,Cash
+S0105,2025-04-09,East,Bhubaneswar,Clothing,T-Shirt,2,599,0,1198.00,UPI
+S0106,2025-05-22,South,Chennai,Grocery,Cooking Oil 1L,2,165,10,297.00,Cash
+S0107,2025-07-04,North,Delhi,Grocery,Cooking Oil 1L,3,165,0,495.00,Cash
+S0108,2025-01-24,North,Delhi,Beauty,Shampoo,2,249,5,473.10,Cash
+S0109,2025-10-21,South,Bengaluru,Home,Desk Lamp,1,899,0,899.00,Net Banking
+S0110,2025-01-27,West,Pune,Home,Desk Lamp,3,899,0,2697.00,Net Banking
+S0111,2025-02-07,North,Delhi,Electronics,Mouse,4,699,10,2516.40,Card
+S0112,2025-05-08,South,Hyderabad,Beauty,Face Wash,3,299,0,897.00,Net Banking
+S0113,2025-08-15,South,Bengaluru,Beauty,Shampoo,4,249,10,896.40,Net Banking
+S0114,2025-11-09,East,Kolkata,Beauty,Face Wash,5,299,0,1495.00,Card
+S0115,2025-03-22,South,Hyderabad,Clothing,T-Shirt,6,599,0,3594.00,Card
+S0116,2025-08-19,North,Jaipur,Grocery,Rice 5kg,1,420,10,378.00,Cash
+S0117,2025-12-26,North,Jaipur,Grocery,Cooking Oil 1L,3,165,5,470.25,UPI
+S0118,2025-12-05,South,Hyderabad,Clothing,T-Shirt,6,599,15,3054.90,Net Banking
+S0119,2025-05-17,North,Delhi,Beauty,Shampoo,2,249,0,498.00,UPI
+S0120,2025-10-19,North,Jaipur,Grocery,Rice 5kg,3,420,15,1071.00,Net Banking
+S0121,2025-12-25,North,Jaipur,Home,Desk Lamp,6,899,5,5124.30,Cash
+S0122,2025-01-21,West,Pune,Home,Desk Lamp,1,899,15,764.15,Cash
+S0123,2025-12-12,East,Kolkata,Electronics,Headphones,1,1499,0,1499.00,Cash
+S0124,2025-11-30,North,Jaipur,Grocery,Rice 5kg,4,420,15,1428.00,Cash
+S0125,2025-02-16,South,Bengaluru,Beauty,Face Wash,4,299,10,1076.40,Cash
+S0126,2025-03-24,West,Pune,Clothing,Jeans,3,1299,0,3897.00,Net Banking
+S0127,2025-10-09,West,Mumbai,Clothing,T-Shirt,6,599,10,3234.60,Net Banking
+S0128,2025-03-01,North,Jaipur,Clothing,Jeans,3,1299,5,3702.15,UPI
+S0129,2025-09-23,West,Pune,Home,Water Bottle,1,349,0,349.00,Net Banking
+S0130,2025-10-09,West,Mumbai,Electronics,Headphones,2,1499,5,2848.10,Cash
+S0131,2025-11-19,West,Mumbai,Home,Desk Lamp,1,899,0,899.00,Card
+S0132,2025-07-28,East,Kolkata,Beauty,Shampoo,1,249,15,211.65,Card
+S0133,2025-09-13,North,Jaipur,Home,Desk Lamp,1,899,0,899.00,Cash
+S0134,2025-08-22,West,Mumbai,Home,Desk Lamp,4,899,0,3596.00,Net Banking
+S0135,2025-02-05,South,Bengaluru,Beauty,Face Wash,5,299,0,1495.00,Net Banking
+S0136,2025-05-25,East,Bhubaneswar,Beauty,Shampoo,3,249,0,747.00,Net Banking
+S0137,2025-06-26,South,Bengaluru,Home,Desk Lamp,5,899,10,4045.50,Net Banking
+S0138,2025-10-20,West,Pune,Clothing,Jeans,2,1299,0,2598.00,Card
+S0139,2025-12-28,West,Pune,Electronics,Headphones,3,1499,10,4047.30,Net Banking
+S0140,2025-09-15,South,Chennai,Home,Desk Lamp,1,899,0,899.00,Cash
+S0141,2025-08-22,North,Delhi,Home,Desk Lamp,1,899,15,764.15,Card
+S0142,2025-05-16,West,Pune,Grocery,Rice 5kg,1,420,10,378.00,Net Banking
+S0143,2025-07-14,North,Jaipur,Clothing,Jeans,6,1299,15,6624.90,Net Banking
+S0144,2025-11-20,North,Jaipur,Beauty,Face Wash,1,299,0,299.00,Card
+S0145,2025-08-16,North,Delhi,Home,Water Bottle,1,349,0,349.00,Cash
+S0146,2025-05-31,North,Jaipur,Electronics,Headphones,3,1499,0,4497.00,Cash
+S0147,2025-07-30,West,Mumbai,Grocery,Rice 5kg,2,420,15,714.00,Card
+S0148,2025-11-14,South,Chennai,Electronics,Mouse,5,699,10,3145.50,Card
+S0149,2025-08-25,West,Pune,Beauty,Face Wash,2,299,0,598.00,Net Banking
+S0150,2025-12-13,East,Kolkata,Electronics,Headphones,4,1499,5,5696.20,UPI
+S0151,2025-11-24,West,Pune,Clothing,Jeans,5,1299,5,6170.25,Cash
+S0152,2025-09-05,West,Mumbai,Clothing,T-Shirt,2,599,10,1078.20,Card
+S0153,2025-06-01,West,Pune,Beauty,Face Wash,3,299,15,762.45,UPI
+S0154,2025-12-18,West,Mumbai,Clothing,T-Shirt,1,599,15,509.15,Net Banking
+S0155,2025-04-23,East,Kolkata,Grocery,Cooking Oil 1L,5,165,5,783.75,Cash
+S0156,2025-06-08,South,Bengaluru,Electronics,Mouse,6,699,0,4194.00,UPI
+S0157,2025-06-17,East,Bhubaneswar,Grocery,Rice 5kg,1,420,5,399.00,Card
+S0158,2025-09-29,South,Chennai,Grocery,Rice 5kg,5,420,5,1995.00,Cash
+S0159,2025-06-23,South,Hyderabad,Clothing,T-Shirt,4,599,5,2276.20,Net Banking
+S0160,2025-10-13,North,Jaipur,Grocery,Rice 5kg,2,420,10,756.00,UPI
+S0161,2025-03-05,West,Pune,Electronics,Headphones,3,1499,15,3822.45,Cash
+S0162,2025-02-25,East,Kolkata,Beauty,Face Wash,4,299,5,1136.20,Net Banking
+S0163,2025-11-09,North,Delhi,Beauty,Face Wash,5,299,5,1420.25,UPI
+S0164,2025-03-01,West,Mumbai,Clothing,T-Shirt,6,599,10,3234.60,UPI
+S0165,2025-02-19,North,Delhi,Clothing,T-Shirt,4,599,0,2396.00,Card
+S0166,2025-08-03,West,Mumbai,Home,Desk Lamp,3,899,15,2292.45,Net Banking
+S0167,2025-05-24,North,Delhi,Home,Desk Lamp,5,899,10,4045.50,Cash
+S0168,2025-07-05,South,Hyderabad,Home,Desk Lamp,4,899,0,3596.00,Cash
+S0169,2025-04-08,East,Kolkata,Electronics,Headphones,4,1499,5,5696.20,Net Banking
+S0170,2025-01-11,North,Delhi,Grocery,Cooking Oil 1L,6,165,15,841.50,Cash
+S0171,2025-02-05,South,Chennai,Grocery,Rice 5kg,5,420,0,2100.00,Card
+S0172,2025-11-02,South,Hyderabad,Grocery,Cooking Oil 1L,3,165,0,495.00,Cash
+S0173,2025-03-31,South,Hyderabad,Grocery,Rice 5kg,5,420,5,1995.00,UPI
+S0174,2025-10-29,South,Bengaluru,Electronics,Headphones,3,1499,0,4497.00,UPI
+S0175,2025-08-04,South,Chennai,Clothing,T-Shirt,1,599,0,599.00,UPI
+S0176,2025-09-20,North,Delhi,Home,Desk Lamp,4,899,5,3416.20,Net Banking
+S0177,2025-06-04,South,Bengaluru,Beauty,Face Wash,1,299,15,254.15,UPI
+S0178,2025-12-18,North,Delhi,Home,Desk Lamp,4,899,10,3236.40,Net Banking
+S0179,2025-11-08,West,Mumbai,Electronics,Mouse,1,699,5,664.05,UPI
+S0180,2025-10-08,South,Chennai,Clothing,T-Shirt,5,599,15,2545.75,Cash
+S0181,2025-08-21,West,Pune,Beauty,Face Wash,5,299,5,1420.25,UPI
+S0182,2025-08-09,North,Jaipur,Beauty,Shampoo,6,249,0,1494.00,Card
+S0183,2025-08-01,West,Mumbai,Clothing,Jeans,4,1299,10,4676.40,Cash
+S0184,2025-07-11,West,Mumbai,Clothing,Jeans,6,1299,5,7404.30,Net Banking
+S0185,2025-08-10,North,Delhi,Electronics,Mouse,1,699,0,699.00,Cash
+S0186,2025-10-15,South,Chennai,Beauty,Shampoo,1,249,15,211.65,Cash
+S0187,2025-01-27,North,Jaipur,Home,Water Bottle,3,349,10,942.30,Cash
+S0188,2025-04-19,East,Kolkata,Electronics,Mouse,5,699,15,2970.75,Net Banking
+S0189,2025-07-08,South,Hyderabad,Electronics,Mouse,3,699,15,1782.45,Cash
+S0190,2025-11-11,South,Chennai,Home,Water Bottle,5,349,15,1483.25,UPI
+S0191,2025-12-26,East,Bhubaneswar,Electronics,Headphones,2,1499,5,2848.10,Cash
+S0192,2025-10-17,East,Bhubaneswar,Electronics,Headphones,2,1499,0,2998.00,UPI
+S0193,2025-04-21,South,Bengaluru,Electronics,Headphones,1,1499,15,1274.15,Net Banking
+S0194,2025-06-09,West,Pune,Clothing,Jeans,2,1299,5,2468.10,UPI
+S0195,2025-01-26,North,Delhi,Grocery,Rice 5kg,2,420,15,714.00,Cash
+S0196,2025-08-15,West,Pune,Home,Water Bottle,4,349,15,1186.60,Cash
+S0197,2025-08-09,South,Hyderabad,Beauty,Shampoo,1,249,5,236.55,Cash
+S0198,2025-01-24,West,Mumbai,Beauty,Shampoo,6,249,5,1419.30,Net Banking
+S0199,2025-04-19,North,Delhi,Electronics,Headphones,2,1499,5,2848.10,Cash
+S0200,2025-09-12,East,Bhubaneswar,Clothing,Jeans,1,1299,0,1299.00,Card
+S0201,2025-09-14,South,Chennai,Home,Water Bottle,5,349,0,1745.00,Cash
+S0202,2025-08-12,North,Delhi,Home,Water Bottle,6,349,0,2094.00,Net Banking
+S0203,2025-10-21,North,Jaipur,Clothing,Jeans,5,1299,10,5845.50,Net Banking
+S0204,2025-06-16,East,Kolkata,Electronics,Mouse,4,699,0,2796.00,Net Banking
+S0205,2025-05-05,East,Bhubaneswar,Electronics,Mouse,4,699,0,2796.00,Net Banking
+S0206,2025-04-24,North,Jaipur,Home,Water Bottle,3,349,5,994.65,Card
+S0207,2025-09-29,North,Delhi,Beauty,Shampoo,6,249,0,1494.00,Cash
+S0208,2025-03-16,East,Bhubaneswar,Grocery,Rice 5kg,2,420,0,840.00,Card
+S0209,2025-04-01,South,Chennai,Beauty,Face Wash,2,299,0,598.00,Net Banking
+S0210,2025-12-15,West,Pune,Beauty,Face Wash,5,299,10,1345.50,Cash
+S0211,2025-08-15,South,Chennai,Home,Desk Lamp,1,899,10,809.10,Cash
+S0212,2025-09-17,East,Kolkata,Beauty,Face Wash,1,299,5,284.05,Cash
+S0213,2025-07-08,West,Pune,Home,Desk Lamp,1,899,0,899.00,UPI
+S0214,2025-07-16,North,Jaipur,Beauty,Face Wash,5,299,15,1270.75,UPI
+S0215,2025-06-14,West,Pune,Beauty,Face Wash,6,299,0,1794.00,Card
+S0216,2025-02-13,North,Delhi,Home,Desk Lamp,1,899,5,854.05,UPI
+S0217,2025-09-25,South,Chennai,Home,Desk Lamp,4,899,15,3056.60,Card
+S0218,2025-07-29,East,Bhubaneswar,Clothing,Jeans,3,1299,10,3507.30,UPI
+S0219,2025-10-13,East,Bhubaneswar,Electronics,Mouse,3,699,0,2097.00,Cash
+S0220,2025-02-11,East,Kolkata,Beauty,Face Wash,2,299,5,568.10,Cash
+S0221,2025-12-29,East,Kolkata,Home,Water Bottle,2,349,15,593.30,Cash
+S0222,2025-02-17,West,Pune,Clothing,Jeans,2,1299,15,2208.30,Cash
+S0223,2025-04-20,North,Jaipur,Clothing,Jeans,3,1299,0,3897.00,Net Banking
+S0224,2025-02-09,South,Bengaluru,Grocery,Cooking Oil 1L,2,165,0,330.00,UPI
+S0225,2025-11-02,North,Jaipur,Clothing,Jeans,5,1299,0,6495.00,Card
+S0226,2025-03-26,South,Chennai,Grocery,Rice 5kg,6,420,15,2142.00,Net Banking
+S0227,2025-08-16,North,Jaipur,Home,Water Bottle,3,349,0,1047.00,Net Banking
+S0228,2025-08-29,South,Hyderabad,Beauty,Shampoo,2,249,5,473.10,Cash
+S0229,2025-09-15,West,Pune,Home,Desk Lamp,3,899,10,2427.30,Card
+S0230,2025-01-27,South,Chennai,Beauty,Face Wash,2,299,5,568.10,Net Banking
+S0231,2025-03-05,East,Bhubaneswar,Beauty,Shampoo,1,249,15,211.65,UPI
+S0232,2025-03-17,South,Bengaluru,Clothing,T-Shirt,4,599,15,2036.60,UPI
+S0233,2025-08-01,South,Hyderabad,Home,Desk Lamp,3,899,0,2697.00,Net Banking
+S0234,2025-07-11,East,Kolkata,Grocery,Cooking Oil 1L,4,165,0,660.00,UPI
+S0235,2025-03-16,East,Kolkata,Electronics,Mouse,6,699,5,3984.30,UPI
+S0236,2025-12-28,East,Bhubaneswar,Home,Desk Lamp,6,899,0,5394.00,Net Banking
+S0237,2025-04-21,North,Delhi,Electronics,Mouse,1,699,5,664.05,Net Banking
+S0238,2025-03-04,North,Delhi,Clothing,T-Shirt,2,599,5,1138.10,Card
+S0239,2025-02-26,West,Pune,Beauty,Face Wash,4,299,0,1196.00,UPI
+S0240,2025-01-01,South,Chennai,Grocery,Rice 5kg,3,420,10,1134.00,Cash
+S0241,2025-12-07,South,Chennai,Beauty,Face Wash,4,299,0,1196.00,UPI
+S0242,2025-09-17,East,Kolkata,Electronics,Mouse,5,699,15,2970.75,Net Banking
+S0243,2025-07-11,West,Pune,Electronics,Headphones,6,1499,10,8094.60,UPI
+S0244,2025-12-03,East,Kolkata,Electronics,Mouse,3,699,0,2097.00,Cash
+S0245,2025-06-23,South,Chennai,Electronics,Headphones,3,1499,15,3822.45,Card
+S0246,2025-03-11,West,Mumbai,Home,Desk Lamp,6,899,0,5394.00,Net Banking
+S0247,2025-04-13,North,Delhi,Clothing,T-Shirt,2,599,0,1198.00,Cash
+S0248,2025-08-31,East,Bhubaneswar,Beauty,Shampoo,4,249,15,846.60,UPI
+S0249,2025-12-02,South,Bengaluru,Clothing,T-Shirt,3,599,0,1797.00,Cash
+S0250,2025-08-14,North,Jaipur,Clothing,Jeans,4,1299,10,4676.40,Cash
+S0251,2025-07-08,South,Chennai,Home,Desk Lamp,6,899,10,4854.60,Cash
+S0252,2025-11-05,North,Delhi,Home,Water Bottle,1,349,10,314.10,Cash
+S0253,2025-12-05,East,Bhubaneswar,Electronics,Mouse,1,699,5,664.05,Cash
+S0254,2025-03-27,West,Pune,Beauty,Face Wash,6,299,10,1614.60,Cash
+S0255,2025-11-11,West,Pune,Electronics,Headphones,6,1499,5,8544.30,Cash
+S0256,2025-07-06,North,Delhi,Electronics,Mouse,6,699,10,3774.60,UPI
+S0257,2025-01-18,South,Hyderabad,Beauty,Face Wash,6,299,10,1614.60,UPI
+S0258,2025-10-18,South,Hyderabad,Clothing,Jeans,3,1299,10,3507.30,Card
+S0259,2025-02-09,West,Mumbai,Clothing,Jeans,3,1299,10,3507.30,Cash
+S0260,2025-05-08,West,Mumbai,Clothing,Jeans,6,1299,5,7404.30,UPI
+S0261,2025-10-15,South,Hyderabad,Home,Desk Lamp,5,899,10,4045.50,Cash
+S0262,2025-05-27,East,Bhubaneswar,Home,Desk Lamp,2,899,15,1528.30,Card
+S0263,2025-03-30,North,Jaipur,Grocery,Rice 5kg,1,420,10,378.00,UPI
+S0264,2025-10-09,East,Bhubaneswar,Clothing,Jeans,6,1299,0,7794.00,Cash
+S0265,2025-04-25,South,Hyderabad,Grocery,Rice 5kg,3,420,15,1071.00,Card
+S0266,2025-07-04,South,Chennai,Grocery,Cooking Oil 1L,4,165,0,660.00,Cash
+S0267,2025-02-14,West,Mumbai,Beauty,Shampoo,2,249,15,423.30,Cash
+S0268,2025-07-29,West,Mumbai,Home,Desk Lamp,5,899,10,4045.50,Card
+S0269,2025-12-15,East,Bhubaneswar,Electronics,Mouse,4,699,10,2516.40,Card
+S0270,2025-01-29,South,Hyderabad,Grocery,Rice 5kg,4,420,15,1428.00,Card
+S0271,2025-12-30,East,Kolkata,Grocery,Rice 5kg,2,420,5,798.00,Cash
+S0272,2025-11-22,East,Bhubaneswar,Electronics,Mouse,3,699,0,2097.00,Card
+S0273,2025-09-15,East,Kolkata,Beauty,Face Wash,5,299,0,1495.00,Card
+S0274,2025-06-22,South,Chennai,Beauty,Face Wash,6,299,15,1524.90,UPI
+S0275,2025-05-16,North,Delhi,Electronics,Mouse,1,699,15,594.15,Net Banking
+S0276,2025-05-29,North,Jaipur,Home,Desk Lamp,6,899,15,4584.90,Net Banking
+S0277,2025-02-07,South,Chennai,Home,Water Bottle,3,349,10,942.30,UPI
+S0278,2025-08-26,South,Hyderabad,Home,Desk Lamp,4,899,10,3236.40,Cash
+S0279,2025-06-26,South,Bengaluru,Clothing,Jeans,6,1299,5,7404.30,Card
+S0280,2025-06-13,East,Kolkata,Beauty,Shampoo,5,249,0,1245.00,Net Banking
+S0281,2025-03-14,North,Delhi,Clothing,T-Shirt,4,599,0,2396.00,UPI
+S0282,2025-05-08,East,Kolkata,Home,Water Bottle,5,349,10,1570.50,Cash
+S0283,2025-09-21,East,Bhubaneswar,Grocery,Cooking Oil 1L,2,165,10,297.00,Net Banking
+S0284,2025-07-21,East,Bhubaneswar,Home,Desk Lamp,1,899,0,899.00,Card
+S0285,2025-01-26,South,Bengaluru,Beauty,Face Wash,3,299,0,897.00,Net Banking
+S0286,2025-02-25,West,Pune,Clothing,T-Shirt,5,599,0,2995.00,Card
+S0287,2025-01-24,East,Bhubaneswar,Clothing,Jeans,4,1299,5,4936.20,UPI
+S0288,2025-02-07,South,Bengaluru,Clothing,Jeans,5,1299,5,6170.25,Net Banking
+S0289,2025-03-02,East,Kolkata,Beauty,Face Wash,6,299,15,1524.90,UPI
+S0290,2025-07-07,West,Mumbai,Clothing,Jeans,3,1299,15,3312.45,Card
+S0291,2025-01-20,West,Mumbai,Beauty,Shampoo,1,249,0,249.00,Cash
+S0292,2025-11-07,West,Mumbai,Beauty,Shampoo,4,249,0,996.00,Cash
+S0293,2025-06-03,East,Bhubaneswar,Grocery,Rice 5kg,4,420,15,1428.00,Net Banking
+S0294,2025-06-19,East,Kolkata,Home,Desk Lamp,1,899,5,854.05,Net Banking
+S0295,2025-05-16,East,Kolkata,Electronics,Headphones,5,1499,10,6745.50,UPI
+S0296,2025-07-14,West,Mumbai,Grocery,Rice 5kg,5,420,15,1785.00,Card
+S0297,2025-04-08,North,Delhi,Beauty,Face Wash,6,299,0,1794.00,Net Banking
+S0298,2025-12-20,East,Kolkata,Home,Water Bottle,2,349,10,628.20,Net Banking
+S0299,2025-09-23,West,Mumbai,Electronics,Headphones,6,1499,0,8994.00,Cash
+S0300,2025-03-30,West,Pune,Beauty,Shampoo,4,249,5,946.20,Cash
+S0301,2025-04-09,East,Kolkata,Clothing,T-Shirt,5,599,10,2695.50,Cash
+S0302,2025-12-27,East,Kolkata,Grocery,Cooking Oil 1L,3,165,5,470.25,Net Banking
+S0303,2025-05-21,East,Bhubaneswar,Home,Desk Lamp,3,899,15,2292.45,UPI
+S0304,2025-05-29,West,Mumbai,Home,Water Bottle,3,349,0,1047.00,Cash
+S0305,2025-09-03,North,Delhi,Clothing,Jeans,4,1299,5,4936.20,Card
+S0306,2025-03-12,East,Kolkata,Beauty,Shampoo,6,249,5,1419.30,Card
+S0307,2025-04-26,South,Chennai,Electronics,Headphones,6,1499,15,7644.90,Card
+S0308,2025-08-30,North,Delhi,Electronics,Mouse,4,699,5,2656.20,Card
+S0309,2025-12-01,North,Jaipur,Beauty,Shampoo,2,249,10,448.20,Net Banking
+S0310,2025-11-27,South,Hyderabad,Clothing,T-Shirt,3,599,5,1707.15,UPI
+S0311,2025-03-31,South,Bengaluru,Beauty,Shampoo,6,249,0,1494.00,Card
+S0312,2025-05-29,North,Delhi,Home,Water Bottle,4,349,0,1396.00,UPI
+S0313,2025-06-21,East,Bhubaneswar,Beauty,Face Wash,5,299,0,1495.00,Net Banking
+S0314,2025-05-20,West,Mumbai,Grocery,Rice 5kg,5,420,10,1890.00,UPI
+S0315,2025-11-28,East,Bhubaneswar,Grocery,Rice 5kg,6,420,10,2268.00,Card
+S0316,2025-12-12,North,Delhi,Clothing,Jeans,3,1299,15,3312.45,Card
+S0317,2025-02-14,West,Pune,Home,Water Bottle,5,349,5,1657.75,UPI
+S0318,2025-05-08,South,Hyderabad,Grocery,Rice 5kg,4,420,5,1596.00,Cash
+S0319,2025-06-18,West,Pune,Grocery,Cooking Oil 1L,4,165,5,627.00,UPI
+S0320,2025-02-01,East,Kolkata,Clothing,Jeans,6,1299,0,7794.00,Net Banking
+S0321,2025-12-27,East,Bhubaneswar,Grocery,Rice 5kg,4,420,15,1428.00,UPI
+S0322,2025-04-23,East,Kolkata,Clothing,Jeans,5,1299,0,6495.00,Net Banking
+S0323,2025-07-11,South,Bengaluru,Home,Desk Lamp,6,899,15,4584.90,Net Banking
+S0324,2025-02-11,South,Chennai,Grocery,Cooking Oil 1L,6,165,15,841.50,Net Banking
+S0325,2025-02-01,East,Kolkata,Electronics,Mouse,5,699,0,3495.00,Card
+S0326,2025-03-01,South,Chennai,Clothing,Jeans,5,1299,10,5845.50,Card
+S0327,2025-01-29,West,Pune,Electronics,Mouse,5,699,10,3145.50,Card
+S0328,2025-10-14,West,Pune,Home,Desk Lamp,5,899,0,4495.00,Cash
+S0329,2025-04-22,North,Delhi,Home,Water Bottle,3,349,0,1047.00,UPI
+S0330,2025-10-05,West,Mumbai,Clothing,Jeans,6,1299,0,7794.00,UPI
+S0331,2025-04-03,West,Mumbai,Electronics,Headphones,3,1499,10,4047.30,Net Banking
+S0332,2025-07-12,East,Kolkata,Home,Water Bottle,4,349,10,1256.40,Card
+S0333,2025-07-21,East,Kolkata,Electronics,Mouse,2,699,15,1188.30,Card
+S0334,2025-12-11,North,Jaipur,Electronics,Headphones,3,1499,10,4047.30,Net Banking
+S0335,2025-03-21,South,Bengaluru,Grocery,Cooking Oil 1L,4,165,5,627.00,Card
+S0336,2025-11-11,North,Delhi,Electronics,Headphones,6,1499,10,8094.60,Card
+S0337,2025-01-18,South,Bengaluru,Electronics,Mouse,1,699,15,594.15,UPI
+S0338,2025-04-30,South,Chennai,Electronics,Headphones,4,1499,10,5396.40,Card
+S0339,2025-04-30,North,Jaipur,Grocery,Rice 5kg,5,420,5,1995.00,Cash
+S0340,2025-04-24,South,Bengaluru,Clothing,T-Shirt,2,599,15,1018.30,Cash
+S0341,2025-03-31,East,Bhubaneswar,Electronics,Headphones,5,1499,15,6370.75,Net Banking
+S0342,2025-09-26,North,Jaipur,Clothing,Jeans,6,1299,10,7014.60,Net Banking
+S0343,2025-04-05,West,Pune,Grocery,Rice 5kg,3,420,10,1134.00,Card
+S0344,2025-08-26,South,Hyderabad,Clothing,T-Shirt,6,599,0,3594.00,Net Banking
+S0345,2025-07-18,West,Mumbai,Beauty,Shampoo,5,249,0,1245.00,Cash
+S0346,2025-08-19,South,Bengaluru,Clothing,Jeans,6,1299,0,7794.00,UPI
+S0347,2025-12-11,South,Chennai,Electronics,Headphones,3,1499,10,4047.30,UPI
+S0348,2025-04-22,North,Jaipur,Grocery,Cooking Oil 1L,5,165,15,701.25,Card
+S0349,2025-04-08,East,Kolkata,Clothing,T-Shirt,1,599,0,599.00,Net Banking
+S0350,2025-07-23,South,Hyderabad,Beauty,Face Wash,6,299,0,1794.00,Cash
+S0351,2025-11-29,East,Bhubaneswar,Home,Water Bottle,4,349,15,1186.60,Cash
+S0352,2025-08-27,East,Kolkata,Clothing,Jeans,5,1299,10,5845.50,Net Banking
+S0353,2025-07-31,East,Kolkata,Grocery,Cooking Oil 1L,3,165,5,470.25,Card
+S0354,2025-10-27,South,Chennai,Electronics,Headphones,3,1499,15,3822.45,Net Banking
+S0355,2025-04-28,East,Bhubaneswar,Grocery,Rice 5kg,2,420,5,798.00,Card
+S0356,2025-05-12,West,Pune,Beauty,Shampoo,6,249,5,1419.30,Net Banking
+S0357,2025-03-28,West,Mumbai,Grocery,Rice 5kg,6,420,5,2394.00,Net Banking
+S0358,2025-09-26,South,Hyderabad,Beauty,Shampoo,6,249,0,1494.00,UPI
+S0359,2025-11-19,North,Delhi,Electronics,Headphones,4,1499,0,5996.00,UPI
+S0360,2025-08-22,South,Bengaluru,Electronics,Headphones,2,1499,15,2548.30,UPI
+S0361,2025-09-30,West,Pune,Home,Desk Lamp,1,899,0,899.00,UPI
+S0362,2025-10-02,North,Jaipur,Beauty,Shampoo,6,249,5,1419.30,UPI
+S0363,2025-09-26,West,Mumbai,Grocery,Rice 5kg,1,420,0,420.00,Card
+S0364,2025-07-01,South,Bengaluru,Beauty,Face Wash,5,299,5,1420.25,Net Banking
+S0365,2025-10-17,North,Delhi,Clothing,Jeans,4,1299,10,4676.40,Card
+S0366,2025-02-17,East,Bhubaneswar,Electronics,Mouse,6,699,0,4194.00,Net Banking
+S0367,2025-11-23,West,Mumbai,Beauty,Shampoo,4,249,0,996.00,Card
+S0368,2025-10-17,North,Delhi,Home,Desk Lamp,4,899,5,3416.20,UPI
+S0369,2025-09-01,South,Bengaluru,Grocery,Cooking Oil 1L,6,165,15,841.50,UPI
+S0370,2025-12-03,North,Delhi,Clothing,T-Shirt,5,599,15,2545.75,Card
+S0371,2025-03-15,East,Bhubaneswar,Electronics,Headphones,2,1499,15,2548.30,UPI
+S0372,2025-10-18,East,Bhubaneswar,Grocery,Rice 5kg,5,420,0,2100.00,Cash
+S0373,2025-09-14,West,Pune,Grocery,Rice 5kg,6,420,0,2520.00,UPI
+S0374,2025-06-24,North,Jaipur,Home,Water Bottle,2,349,0,698.00,Cash
+S0375,2025-04-27,North,Jaipur,Clothing,T-Shirt,4,599,10,2156.40,Net Banking
+S0376,2025-12-05,West,Pune,Grocery,Rice 5kg,6,420,15,2142.00,UPI
+S0377,2025-02-12,East,Bhubaneswar,Grocery,Cooking Oil 1L,6,165,0,990.00,Card
+S0378,2025-06-12,West,Pune,Grocery,Rice 5kg,6,420,10,2268.00,UPI
+S0379,2025-07-04,North,Jaipur,Electronics,Headphones,3,1499,10,4047.30,UPI
+S0380,2025-08-18,South,Chennai,Electronics,Mouse,2,699,10,1258.20,Net Banking
+S0381,2025-10-11,North,Delhi,Electronics,Headphones,1,1499,5,1424.05,Cash
+S0382,2025-07-18,West,Mumbai,Electronics,Headphones,3,1499,10,4047.30,Card
+S0383,2025-05-18,South,Bengaluru,Home,Water Bottle,2,349,0,698.00,Cash
+S0384,2025-08-11,West,Pune,Grocery,Rice 5kg,1,420,0,420.00,Net Banking
+S0385,2025-05-09,East,Kolkata,Home,Desk Lamp,1,899,5,854.05,Net Banking
+S0386,2025-06-05,South,Hyderabad,Home,Desk Lamp,1,899,0,899.00,Net Banking
+S0387,2025-08-14,East,Bhubaneswar,Beauty,Face Wash,4,299,5,1136.20,Net Banking
+S0388,2025-12-22,South,Hyderabad,Clothing,T-Shirt,3,599,15,1527.45,Net Banking
+S0389,2025-05-30,East,Bhubaneswar,Grocery,Rice 5kg,4,420,5,1596.00,Card
+S0390,2025-07-06,East,Kolkata,Home,Water Bottle,3,349,10,942.30,Card
+S0391,2025-12-29,South,Hyderabad,Beauty,Shampoo,1,249,10,224.10,Net Banking
+S0392,2025-03-13,East,Bhubaneswar,Electronics,Mouse,4,699,10,2516.40,Card
+S0393,2025-07-13,East,Kolkata,Grocery,Rice 5kg,6,420,10,2268.00,Net Banking
+S0394,2025-09-17,West,Pune,Beauty,Face Wash,4,299,15,1016.60,UPI
+S0395,2025-02-25,East,Kolkata,Beauty,Shampoo,5,249,0,1245.00,Cash
+S0396,2025-11-27,South,Chennai,Beauty,Face Wash,1,299,15,254.15,Net Banking
+S0397,2025-02-20,East,Bhubaneswar,Home,Water Bottle,1,349,0,349.00,Card
+S0398,2025-08-26,South,Chennai,Home,Desk Lamp,3,899,10,2427.30,Card
+S0399,2025-06-01,East,Bhubaneswar,Electronics,Headphones,4,1499,0,5996.00,UPI
+S0400,2025-06-25,North,Jaipur,Grocery,Rice 5kg,3,420,5,1197.00,Card
+S0401,2025-08-13,West,Pune,Clothing,Jeans,4,1299,0,5196.00,Cash
+S0402,2025-01-12,North,Jaipur,Clothing,T-Shirt,1,599,0,599.00,UPI
+S0403,2025-10-10,South,Hyderabad,Grocery,Cooking Oil 1L,5,165,0,825.00,Cash
+S0404,2025-11-19,West,Mumbai,Home,Desk Lamp,2,899,10,1618.20,Card
+S0405,2025-04-12,West,Pune,Home,Water Bottle,1,349,15,296.65,Net Banking
+S0406,2025-04-16,West,Pune,Electronics,Headphones,6,1499,0,8994.00,UPI
+S0407,2025-06-16,North,Delhi,Beauty,Shampoo,2,249,5,473.10,Net Banking
+S0408,2025-09-28,North,Jaipur,Clothing,T-Shirt,6,599,10,3234.60,Net Banking
+S0409,2025-06-30,West,Pune,Beauty,Face Wash,1,299,5,284.05,Card
+S0410,2025-12-11,East,Kolkata,Beauty,Face Wash,5,299,0,1495.00,Cash
+S0411,2025-04-04,North,Jaipur,Grocery,Cooking Oil 1L,3,165,0,495.00,Card
+S0412,2025-10-22,West,Pune,Home,Water Bottle,5,349,0,1745.00,Net Banking
+S0413,2025-12-22,South,Chennai,Home,Desk Lamp,6,899,15,4584.90,Card
+S0414,2025-04-06,South,Bengaluru,Home,Desk Lamp,3,899,0,2697.00,Net Banking
+S0415,2025-03-11,North,Delhi,Clothing,Jeans,1,1299,10,1169.10,Net Banking
+S0416,2025-08-01,West,Pune,Home,Water Bottle,6,349,10,1884.60,Net Banking
+S0417,2025-04-23,South,Bengaluru,Electronics,Mouse,5,699,0,3495.00,UPI
+S0418,2025-03-28,East,Bhubaneswar,Grocery,Cooking Oil 1L,5,165,5,783.75,Net Banking
+S0419,2025-10-06,North,Jaipur,Beauty,Face Wash,1,299,5,284.05,UPI
+S0420,2025-02-22,West,Mumbai,Beauty,Shampoo,2,249,10,448.20,Cash
+S0421,2025-02-14,North,Jaipur,Home,Desk Lamp,3,899,5,2562.15,UPI
+S0422,2025-12-19,South,Bengaluru,Grocery,Cooking Oil 1L,6,165,15,841.50,Net Banking
+S0423,2025-04-16,South,Hyderabad,Beauty,Face Wash,2,299,0,598.00,Cash
+S0424,2025-06-15,East,Bhubaneswar,Beauty,Face Wash,5,299,0,1495.00,Cash
+S0425,2025-03-11,East,Bhubaneswar,Beauty,Shampoo,6,249,0,1494.00,UPI
+S0426,2025-05-08,East,Kolkata,Grocery,Rice 5kg,6,420,0,2520.00,Cash
+S0427,2025-10-23,South,Chennai,Home,Water Bottle,4,349,0,1396.00,Cash
+S0428,2025-11-21,West,Mumbai,Home,Water Bottle,4,349,0,1396.00,Net Banking
+S0429,2025-06-17,East,Kolkata,Clothing,Jeans,4,1299,10,4676.40,UPI
+S0430,2025-07-23,West,Mumbai,Clothing,Jeans,1,1299,15,1104.15,Net Banking
+S0431,2025-05-26,South,Bengaluru,Home,Desk Lamp,3,899,5,2562.15,Card
+S0432,2025-01-24,West,Mumbai,Clothing,Jeans,6,1299,0,7794.00,Net Banking
+S0433,2025-08-22,North,Delhi,Electronics,Mouse,2,699,10,1258.20,Net Banking
+S0434,2025-03-23,South,Bengaluru,Grocery,Rice 5kg,6,420,5,2394.00,UPI
+S0435,2025-12-07,East,Kolkata,Clothing,T-Shirt,1,599,5,569.05,UPI
+S0436,2025-08-08,West,Mumbai,Clothing,T-Shirt,6,599,0,3594.00,UPI
+S0437,2025-03-09,North,Delhi,Grocery,Cooking Oil 1L,4,165,0,660.00,Net Banking
+S0438,2025-03-03,North,Jaipur,Electronics,Headphones,6,1499,5,8544.30,Card
+S0439,2025-02-15,West,Mumbai,Electronics,Mouse,2,699,10,1258.20,UPI
+S0440,2025-07-15,East,Kolkata,Clothing,Jeans,3,1299,0,3897.00,Card
+S0441,2025-11-09,North,Delhi,Beauty,Shampoo,5,249,0,1245.00,Net Banking
+S0442,2025-07-30,East,Bhubaneswar,Grocery,Cooking Oil 1L,6,165,0,990.00,Card
+S0443,2025-10-29,North,Jaipur,Electronics,Mouse,2,699,0,1398.00,Cash
+S0444,2025-05-22,West,Mumbai,Clothing,Jeans,2,1299,0,2598.00,Card
+S0445,2025-04-16,East,Kolkata,Electronics,Headphones,6,1499,5,8544.30,Net Banking
+S0446,2025-07-17,East,Kolkata,Electronics,Headphones,2,1499,10,2698.20,Card
+S0447,2025-01-07,West,Pune,Beauty,Face Wash,1,299,15,254.15,Cash
+S0448,2025-07-07,South,Chennai,Home,Water Bottle,5,349,10,1570.50,Card
+S0449,2025-02-04,West,Mumbai,Electronics,Mouse,1,699,15,594.15,Cash
+S0450,2025-09-17,South,Bengaluru,Electronics,Headphones,1,1499,10,1349.10,Net Banking
+S0451,2025-10-03,West,Mumbai,Home,Water Bottle,1,349,15,296.65,Cash
+S0452,2025-04-15,North,Delhi,Clothing,T-Shirt,1,599,15,509.15,Cash
+S0453,2025-06-08,West,Pune,Beauty,Face Wash,6,299,0,1794.00,Card
+S0454,2025-03-01,North,Jaipur,Grocery,Cooking Oil 1L,1,165,10,148.50,UPI
+S0455,2025-12-29,East,Kolkata,Grocery,Rice 5kg,1,420,0,420.00,UPI
+S0456,2025-09-22,South,Chennai,Home,Desk Lamp,3,899,15,2292.45,Cash
+S0457,2025-03-02,South,Hyderabad,Clothing,Jeans,2,1299,5,2468.10,Cash
+S0458,2025-05-15,West,Mumbai,Clothing,T-Shirt,5,599,0,2995.00,Net Banking
+S0459,2025-09-13,West,Mumbai,Beauty,Shampoo,3,249,0,747.00,Cash
+S0460,2025-12-12,South,Chennai,Clothing,T-Shirt,1,599,15,509.15,UPI
+S0461,2025-01-07,South,Hyderabad,Beauty,Shampoo,1,249,0,249.00,UPI
+S0462,2025-04-02,West,Mumbai,Clothing,Jeans,4,1299,0,5196.00,Net Banking
+S0463,2025-06-13,South,Bengaluru,Clothing,Jeans,2,1299,10,2338.20,UPI
+S0464,2025-04-02,East,Kolkata,Electronics,Mouse,5,699,0,3495.00,UPI
+S0465,2025-06-09,West,Pune,Electronics,Mouse,4,699,5,2656.20,UPI
+S0466,2025-05-30,West,Pune,Electronics,Headphones,3,1499,0,4497.00,Card
+S0467,2025-04-11,West,Mumbai,Clothing,Jeans,5,1299,10,5845.50,Card
+S0468,2025-10-05,North,Jaipur,Home,Water Bottle,1,349,0,349.00,UPI
+S0469,2025-06-07,East,Kolkata,Electronics,Headphones,6,1499,10,8094.60,Card
+S0470,2025-03-14,South,Chennai,Home,Water Bottle,4,349,0,1396.00,Cash
+S0471,2025-07-31,North,Jaipur,Electronics,Headphones,2,1499,15,2548.30,Net Banking
+S0472,2025-03-10,North,Jaipur,Beauty,Face Wash,1,299,15,254.15,UPI
+S0473,2025-05-02,North,Jaipur,Home,Water Bottle,6,349,0,2094.00,Cash
+S0474,2025-06-12,East,Bhubaneswar,Home,Water Bottle,6,349,5,1989.30,Cash
+S0475,2025-10-27,South,Hyderabad,Electronics,Mouse,2,699,0,1398.00,Card
+S0476,2025-06-10,North,Jaipur,Grocery,Rice 5kg,4,420,10,1512.00,UPI
+S0477,2025-08-26,East,Bhubaneswar,Grocery,Cooking Oil 1L,4,165,5,627.00,UPI
+S0478,2025-12-27,North,Delhi,Grocery,Rice 5kg,6,420,5,2394.00,Card
+S0479,2025-07-02,East,Bhubaneswar,Grocery,Rice 5kg,1,420,0,420.00,UPI
+S0480,2025-07-27,East,Bhubaneswar,Clothing,T-Shirt,2,599,0,1198.00,Card
+S0481,2025-03-04,North,Delhi,Home,Desk Lamp,1,899,0,899.00,UPI
+S0482,2025-07-10,South,Chennai,Grocery,Rice 5kg,2,420,10,756.00,UPI
+S0483,2025-04-12,East,Bhubaneswar,Electronics,Mouse,1,699,0,699.00,Card
+S0484,2025-08-25,North,Delhi,Clothing,Jeans,1,1299,0,1299.00,Card
+S0485,2025-07-15,West,Pune,Home,Water Bottle,4,349,0,1396.00,Card
+S0486,2025-05-24,East,Bhubaneswar,Grocery,Cooking Oil 1L,2,165,5,313.50,Card
+S0487,2025-05-06,North,Jaipur,Beauty,Face Wash,5,299,15,1270.75,Net Banking
+S0488,2025-02-14,West,Pune,Beauty,Shampoo,4,249,0,996.00,Net Banking
+S0489,2025-05-08,South,Chennai,Home,Water Bottle,2,349,15,593.30,UPI
+S0490,2025-09-06,West,Pune,Clothing,Jeans,4,1299,15,4416.60,Cash
+S0491,2025-06-13,West,Mumbai,Clothing,T-Shirt,2,599,0,1198.00,UPI
+S0492,2025-07-03,East,Kolkata,Electronics,Headphones,4,1499,15,5096.60,Card
+S0493,2025-05-17,North,Delhi,Grocery,Cooking Oil 1L,6,165,0,990.00,Card
+S0494,2025-05-02,West,Pune,Clothing,Jeans,2,1299,0,2598.00,Cash
+S0495,2025-03-14,North,Delhi,Clothing,Jeans,5,1299,15,5520.75,Net Banking
+S0496,2025-02-16,East,Kolkata,Grocery,Rice 5kg,4,420,0,1680.00,Card
+S0497,2025-01-01,South,Bengaluru,Electronics,Headphones,5,1499,10,6745.50,Card
+S0498,2025-06-15,South,Hyderabad,Clothing,Jeans,6,1299,0,7794.00,UPI
+S0499,2025-02-26,South,Chennai,Beauty,Face Wash,6,299,0,1794.00,Cash
+S0500,2025-10-28,North,Delhi,Clothing,Jeans,6,1299,10,7014.60,Cash
